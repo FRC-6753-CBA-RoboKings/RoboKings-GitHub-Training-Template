@@ -4,7 +4,7 @@
 
 Training only. The model assumes constant speed and ignores acceleration and wheel slip. No robot, WPILib or vendor libraries required. Never deploy these examples.
 
-[Coach setup and demo](COACH.md) · [Quick reference](QUICK.md) · [Station files](stations/)
+[Quick reference](QUICK.md) · [Station files](stations/)
 
 ## 1 · Find your station
 
